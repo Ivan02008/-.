@@ -1,0 +1,11 @@
+Z:\ИСПб-035\Храмов\form1\form1\bin\Debug\form1.exe.config
+Z:\ИСПб-035\Храмов\form1\form1\bin\Debug\form1.exe
+Z:\ИСПб-035\Храмов\form1\form1\bin\Debug\form1.pdb
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.csprojResolveAssemblyReference.cache
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.Form1.resources
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.Properties.Resources.resources
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.csproj.GenerateResource.Cache
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.exe
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.pdb
+Z:\ИСПб-035\Храмов\form1\form1\obj\Debug\form1.Form2.resources
+Z:\ИСПб-035\Храмов\form1\form1\bin\Debug\логины и ароли.accdb
